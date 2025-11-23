@@ -1,0 +1,188 @@
+{
+  "users": [
+    { "id": 1, "username": "ana", "name": "Ana López" },
+    { "id": 2, "username": "juan", "name": "Juan Pérez" }
+  ],
+  "anuncios": [
+    {
+      "id": 1,
+      "userId": 1,
+      "titulo": "Bicicleta de montaña 26\"",
+      "descripcion": "Buen estado, cambio Shimano, frenos V-brake.",
+      "precio": 2500,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=Bici+1"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "titulo": "Cámara réflex Canon",
+      "descripcion": "EOS 600D con objetivo 18-55mm.",
+      "precio": 4300,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=Camara"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "titulo": "Mesa de comedor vintage",
+      "descripcion": "Madera maciza, 6 plazas, algunas marcas de uso.",
+      "precio": 1800,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=Mesa"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "titulo": "Busco sofá 3 plazas",
+      "descripcion": "Busco sofá cómodo para piso joven, presupuesto 1500-2500.",
+      "precio": 2000,
+      "tipo": "compra",
+      "imagen": ""
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "titulo": "iPhone XR",
+      "descripcion": "32GB, funciona perfecto, funda incluida.",
+      "precio": 3500,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=iPhone+XR"
+    },
+    {
+      "id": 6,
+      "userId": 2,
+      "titulo": "Busco libro 'Cien años de soledad'",
+      "descripcion": "Quiero edición de bolsillo o similar.",
+      "precio": 200,
+      "tipo": "compra",
+      "imagen": ""
+    },
+    {
+      "id": 7,
+      "userId": 1,
+      "titulo": "Monitor 24\" FHD",
+      "descripcion": "IPS, 75Hz, 1ms MPRT.",
+      "precio": 1900,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=Monitor"
+    },
+    {
+      "id": 8,
+      "userId": 2,
+      "titulo": "Silla de oficina ergonómica",
+      "descripcion": "Con reposabrazos, buena para largas jornadas.",
+      "precio": 900,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=Silla"
+    },
+    {
+      "id": 9,
+      "userId": 1,
+      "titulo": "Cochecito bebé",
+      "descripcion": "Ligero, plegable, perfecto para ciudad.",
+      "precio": 1200,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=Cochecito"
+    },
+    {
+      "id": 10,
+      "userId": 2,
+      "titulo": "Busco guitarra acústica",
+      "descripcion": "Principiante, buen estado, presupuesto hasta 1500.",
+      "precio": 1500,
+      "tipo": "compra",
+      "imagen": ""
+    },
+    {
+      "id": 11,
+      "userId": 1,
+      "titulo": "Sartén antiadherente 28cm",
+      "descripcion": "Uso poco, ideal para cocina diaria.",
+      "precio": 250,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=Sarten"
+    },
+    {
+      "id": 12,
+      "userId": 2,
+      "titulo": "PlayStation 4 con 2 mandos",
+      "descripcion": "1TB, varios juegos incluidos.",
+      "precio": 3400,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=PS4"
+    },
+    {
+      "id": 13,
+      "userId": 1,
+      "titulo": "Set de maletas (3 piezas)",
+      "descripcion": "Rigid shell, una con ruedas dañadas.",
+      "precio": 700,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=Maletas"
+    },
+    {
+      "id": 14,
+      "userId": 2,
+      "titulo": "Busco clases de piano",
+      "descripcion": "Busco profesor para nivel intermedio.",
+      "precio": 300,
+      "tipo": "compra",
+      "imagen": ""
+    },
+    {
+      "id": 15,
+      "userId": 1,
+      "titulo": "Micrófono USB para streaming",
+      "descripcion": "Cardioide, con filtro pop.",
+      "precio": 600,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=Micro"
+    },
+    {
+      "id": 16,
+      "userId": 2,
+      "titulo": "Cochecito para perro pequeño",
+      "descripcion": "Reforzado, como nuevo.",
+      "precio": 400,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=Cochecito+Perro"
+    },
+    {
+      "id": 17,
+      "userId": 1,
+      "titulo": "Lámpara de pie articulada",
+      "descripcion": "Ideal para lectura, bombilla incluida.",
+      "precio": 180,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=Lampa"
+    },
+    {
+      "id": 18,
+      "userId": 2,
+      "titulo": "Busco monitor ultrawide",
+      "descripcion": "Más de 29\", para edición y multitarea.",
+      "precio": 6000,
+      "tipo": "compra",
+      "imagen": ""
+    },
+    {
+      "id": 19,
+      "userId": 1,
+      "titulo": "Ruedas de repuesto bicicleta",
+      "descripcion": "700x28c, estado bueno.",
+      "precio": 350,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=Ruedas"
+    },
+    {
+      "id": 20,
+      "userId": 2,
+      "titulo": "Botas de montaña talla 42",
+      "descripcion": "Impermeables, poco uso.",
+      "precio": 1200,
+      "tipo": "venta",
+      "imagen": "https://via.placeholder.com/400x300?text=Botas"
+    }
+  ]
+}
